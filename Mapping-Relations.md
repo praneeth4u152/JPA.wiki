@@ -53,3 +53,5 @@ In the target table i.e. SUBSCRIPTION include @ManyToMany annotation to the sour
 
     private Set<ReaderEntity> readers;
 https://howtodoinjava.com/hibernate/hibernate-many-to-many-mapping-using-annotations/
+
+https://www.logicbig.com/tutorials/java-ee-tutorial/jpa/one-to-many-bidirectional.html
