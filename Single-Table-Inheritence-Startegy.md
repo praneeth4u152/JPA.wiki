@@ -7,10 +7,13 @@ https://www.logicbig.com/tutorials/java-ee-tutorial/jpa/single-table-inheritance
 @Entity
 @DiscriminatorColumn(name = "EMP_TYPE")
 public class Employee { //columns refering are different in both sub classess 
+
 -------------------------
+
 @Entity
 @DiscriminatorValue("F")
 public class FullTimeEmployee extends Employee {
+
 ----------------------------------------------
 @Entity
 @DiscriminatorValue("P")
