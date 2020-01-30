@@ -1,0 +1,1 @@
+https://www.logicbig.com/tutorials/java-ee-tutorial/jpa/joined-table-inheritance/images/overview.png
