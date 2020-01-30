@@ -8,3 +8,5 @@ https://www.logicbig.com/tutorials/java-ee-tutorial/jpa/one-to-many-bidirectiona
 
  @ManyToOne
   private EntityA refEntityA;        // Here in bi directional OneToMany mapping foreign key exist on target table where ManyToOne mapping is placed
+
+Instead of using foreign key we can have a intermediate table to store foreign keys for that we have to use  @JoinTable annotation on the both sides. ,@JoinCOlumns and @InverseJoinColumns on bothe entities .
