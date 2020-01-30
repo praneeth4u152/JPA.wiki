@@ -1,5 +1,7 @@
 https://www.logicbig.com/tutorials/java-ee-tutorial/jpa/table-per-class-inheritance/images/overview.png
 
+In this super class and sub class will have different tables and columns of super cass will be repeated in sub class as well in DB
+
 @Inheritance(strategy = InheritanceType.TABLE_PER_CLASS)
 @Entity
 public class Employee {
