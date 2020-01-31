@@ -1,4 +1,5 @@
 https://codeboje.de/caching-spring-boot/#caching-in-spring-boot
+https://www.developer.com/java/using-second-level-caching-in-a-jpa-application.html
 https://www.baeldung.com/spring-cache-tutorial
 https://www.youtube.com/watch?v=6uWU3gDhZk
 https://www.youtube.com/watch?v=Yjm-izEb7TM
