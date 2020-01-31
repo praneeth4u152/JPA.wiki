@@ -1,6 +1,6 @@
 https://codeboje.de/caching-spring-boot/#caching-in-spring-boot
 https://www.baeldung.com/spring-cache-tutorial
-https://www.youtube.com/watch?v=6uWU3gDhZk4
+https://www.youtube.com/watch?v=6uWU3gDhZk
 https://www.youtube.com/watch?v=Yjm-izEb7TM
 
 Caching in Spring Boot can be enabled using starter pom
