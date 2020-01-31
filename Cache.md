@@ -6,7 +6,7 @@ https://www.youtube.com/watch?v=Yjm-izEb7TM
 
 Caching in Spring Boot can be enabled using starter pom
 
-<spring-boot-starter> cache and if want to go to 3rd pirty cache provider use <spring-boot-starter-data-redis>
+<spring-boot-starter> cache and if want to go to 3rd party cache provider use <spring-boot-starter-data-redis>
 
 <dependency>
     <groupId>org.springframework.boot</groupId>
